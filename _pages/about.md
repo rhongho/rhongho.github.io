@@ -150,14 +150,14 @@ redirect_from:
   white-space: nowrap;
   font-weight: 700;
   color: #093f39;
-  font-size: 0.6em;
+  font-size: 0.72em;
   min-width: 62px;
   background: #f0f7f5;
   border-radius: 3px;
   padding: 2px 6px;
   text-align: center;
 }
-.news-text { color: #333; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.news-text { color: #333; flex: 1; font-size: 0.92em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .news-venue {
   font-weight: 700;
   color: #1565c0;
@@ -275,6 +275,11 @@ redirect_from:
   <li class="news-item">
     <span class="news-date">Nov 2026</span>
     <span class="news-text">Interviewed by <span class="news-venue">WDIV</span> on the Optimizely supply-chain cyberattack.</span>
+  </li>
+
+  <li class="news-item">
+    <span class="news-date">Sep 2026</span>
+    <span class="news-text">Interviewed by <span class="news-venue">Straight Arrow News</span> on AI in hiring and job interviews.</span>
   </li>
 
   <li class="news-item">
