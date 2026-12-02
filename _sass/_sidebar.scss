@@ -153,6 +153,12 @@
   }
 }
 
+.author__employer {
+  @include breakpoint($large) {
+    margin-top: -16px;
+  }
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;
