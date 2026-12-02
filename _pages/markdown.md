@@ -53,7 +53,6 @@ redirect_from:
   background: #fff;
   border: 1px solid #cdeae2;
 }
-.funding-tag.role { color: #fff; background: #093f39; border-color: #093f39; }
 .funding-tag a { color: inherit; text-decoration: none; }
 
 /* ── Vision banner ───────────────────────────────── */
@@ -73,15 +72,22 @@ redirect_from:
   letter-spacing: -0.02em;
   line-height: 1.15;
   border: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.vision-logo {
+  width: 0.95em;
+  height: 0.95em;
+  margin-right: 0.18em;
 }
 .vision-box .vision-subtitle {
-  display: block;
+  flex-basis: 100%;
   font-size: 0.42em;
   color: #4a6b66;
   font-weight: 500;
   letter-spacing: 0.02em;
   margin-top: 4px;
-  vertical-align: middle;
 }
 
 /* ── Member cards ────────────────────────────────── */
@@ -309,7 +315,7 @@ redirect_from:
 
 <!-- ── Vision ─────────────────────────────── -->
 <div class="vision-box">
-  <h2>NIDS Lab<span class="vision-subtitle">Networked Intelligence and Distributed Security</span></h2>
+  <h2><img src="/images/nids-lab-logo.svg" alt="NIDS Lab logo" class="vision-logo">NIDS Lab<span class="vision-subtitle">Networked Intelligence and Distributed Security</span></h2>
 </div>
 
 <!-- ── Current Members ────────────────────── -->

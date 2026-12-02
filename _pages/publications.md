@@ -6,7 +6,32 @@ author_profile: true
 ---
 
 <style>
-.pub-scholar-link { margin-bottom: 20px; font-size: 0.95em; }
+.pub-links { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-bottom: 24px; }
+.pub-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.86em;
+  font-weight: 700;
+  color: #333;
+  text-decoration: none !important;
+}
+.pub-link-btn i { font-size: 1.15em; }
+.pub-link-btn span {
+  position: relative;
+  padding-bottom: 2px;
+}
+.pub-link-btn span::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 100%; bottom: 0;
+  height: 2px;
+  background: currentColor;
+  transition: right 0.2s ease;
+}
+.pub-link-btn:hover { color: #093f39; text-decoration: none; }
+.pub-link-btn:hover span::after { right: 0; }
+.pub-links-sep { color: #ddd; }
 
 .pub-card {
   background: #fff;
@@ -64,10 +89,10 @@ author_profile: true
 }
 </style>
 
-<div class="pub-scholar-link">
-{% if site.author.googlescholar %}
-  Find full citation list on <a href="{{ site.author.googlescholar }}" target="_blank"><strong>Google Scholar</strong></a>.
-{% endif %}
+<div class="pub-links">
+  {% if site.author.googlescholar %}<a class="pub-link-btn" href="{{ site.author.googlescholar }}" target="_blank"><img src="/images/google-scholar-icon.svg" alt="" style="width:1.15em;height:1.15em;"><span>Google Scholar</span></a>{% endif %}
+  {% if site.author.dblp %}<a class="pub-link-btn" href="{{ site.author.dblp }}" target="_blank"><i class="ai ai-dblp" style="color:#004A8F;"></i><span>DBLP</span></a>{% endif %}
+  {% if site.author.orcid %}<a class="pub-link-btn" href="{{ site.author.orcid }}" target="_blank"><i class="ai ai-orcid" style="color:#a6ce39;"></i><span>ORCID</span></a>{% endif %}
 </div>
 
 {% include base_path %}
@@ -90,7 +115,7 @@ author_profile: true
   <div class="pub-authors">{{ post.author }}</div>
   <div class="pub-meta">
     <span class="pub-venue {{ vc }}">{{ post.venue }}</span>
-    <span class="pub-year-badge">{{ post.date | date: "%Y" }}</span>
+    <span class="pub-year-badge">{{ post.date | date: "%Y" }}{% if post.track %} {{ post.track }}{% endif %}</span>
     {% if post.award %}<span class="pub-award">🏆 {{ post.award }}</span>{% endif %}
     <a href="https://scholar.google.com/scholar?q={{ post.title | url_encode }}" target="_blank" style="font-size:0.78em;color:#2a7ae2;text-decoration:none;">Cite ↗</a>
   </div>

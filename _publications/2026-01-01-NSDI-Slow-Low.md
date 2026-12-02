@@ -2,7 +2,7 @@
 title: "Defeating Slow-and-Low Threats via Diffusion Model-Based Generative Inference"
 collection: publications
 permalink: /publication/2026-01-01-NSDI-Slow-Low
-date: 2026-01-01
+date: 2026-09-01
 venue: 'USENIX NSDI'
 paperurl: 'https://www.usenix.org/conference/nsdi26/presentation/mirnajafizadeh'
 citation: ''

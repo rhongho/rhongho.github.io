@@ -18,6 +18,8 @@
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.bio2 %}<p class="author__bio" style="margin-top:-16px;">{{ author.bio2 }}</p>{% endif %}
+    {% if author.employer %}<p class="author__bio" style="margin-top:-16px;">{{ author.employer }}</p>{% endif %}
   </div>
 
   <div class="author__urls-wrapper">
@@ -26,14 +28,11 @@
       {% if author.location %}
         <li class="author__desktop"><i class="fa-solid fa-location-dot icon-pad-right" style="color:#e53935;" aria-hidden="true"></i>{{ author.location }}</li>
       {% endif %}
-      {% if author.employer %}
-        <li class="author__desktop"><i class="fa fa-solid fa-building-columns icon-pad-right" style="color:#093f39;" aria-hidden="true"></i>{{ author.employer }}</li>
-      {% endif %}
       {% if author.uri %}
-        <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" style="color:#1565c0;" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
+        <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-globe icon-pad-right" style="color:#1565c0;" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" style="color:#e65100;" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
+        <li><a href="mailto:{{ author.email }}"><img src="/images/outlook-icon.svg" alt="" style="width:1em;height:1em;vertical-align:-0.125em;margin-right:5px;">{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
@@ -41,7 +40,10 @@
         <li><a href="{{ author.arxiv }}"><i class="ai ai-arxiv ai-fw icon-pad-right" style="color:#b31b1b;"></i>arXiv</a></li>
       {% endif %}
       {% if author.googlescholar %}
-        <li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar icon-pad-right" style="color:#4285F4;"></i>Google Scholar</a></li>
+        <li><a href="{{ author.googlescholar }}"><img src="/images/google-scholar-icon.svg" alt="" style="width:1em;height:1em;vertical-align:-0.125em;margin-right:5px;">Google Scholar</a></li>
+      {% endif %}
+      {% if author.dblp %}
+        <li><a href="{{ author.dblp }}"><i class="ai ai-dblp ai-fw icon-pad-right" style="color:#004A8F;"></i>DBLP</a></li>
       {% endif %}
       {% if author.semantic %}
         <li><a href="{{ author.semantic }}"><i class="ai ai-semantic-scholar ai-fw icon-pad-right" style="color:#1857a4;"></i>Semantic Scholar</a></li>
