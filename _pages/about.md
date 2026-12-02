@@ -243,7 +243,7 @@ redirect_from:
     <span class="hero-title">Adjunct Assistant Professor · AI and Data Science (AIDaS) Institute</span>
   </div>
   <div class="hero-bio">
-    I received dual Ph.D. degrees in Computer Science and Engineering (2020).
+    I received dual Ph.D. degrees in Computer Science and Engineering (2020), and I received the NSF CAREER Award in 2026.
     I'm directing the <a href="/team/" style="color:#0d9488;font-weight:800;text-decoration:underline;text-decoration-color:#7fd8cd;text-decoration-thickness:2px;text-underline-offset:2px;">NIDS Lab</a> (Networked Intelligence and Distributed Security), where we build next-generation systems that narrow the deployment gap between programmable hardware and AI.
     Our goal is the full-scale intelligentization of critical infrastructure to counter the next generation of AI-powered threats. We strengthen its resiliency and sustainability by combining AIOps with agentic systems.
   </div>
