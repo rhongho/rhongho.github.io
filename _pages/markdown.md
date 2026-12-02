@@ -10,7 +10,7 @@ redirect_from:
 <style>
 
 /* ── General ─────────────────────────────────────── */
-.nids-section { margin: 40px 0; }
+.nids-section { margin: 14px 0; }
 .nids-section-title {
   font-size: 1.05em;
   font-weight: 700;
@@ -61,8 +61,8 @@ redirect_from:
   background: transparent;
   border-bottom: 2px solid #e0ece9;
   color: #1a1a1a;
-  padding: 4px 0 14px;
-  margin-bottom: 20px;
+  padding: 4px 0 6px;
+  margin-bottom: 2px;
   position: relative;
 }
 .vision-box h2 {
