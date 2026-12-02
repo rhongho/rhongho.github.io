@@ -45,8 +45,22 @@ author_profile: true
 </style>
 
 <div class="svc-section">
+<div class="svc-section-title">Community Service &amp; K-12 Outreach</div>
+<ul class="svc-list">
+  <li class="svc-item">
+    <span class="svc-year">2021–</span>
+    <span class="svc-role"><strong>Cybersecurity Education Advisory Committee</strong>, South &amp; West Washtenaw Consortium (SWWC) &nbsp;·&nbsp; <a href="https://concentratemedia.com/cybersecurity-programs-prepare-washtenaw-county-high-schoolers-for-future-careers/" target="_blank" style="color:#1565c0;">Media coverage (Oct. 2025)</a></span>
+  </li>
+</ul>
+</div>
+
+<div class="svc-section">
 <div class="svc-section-title">Grant Proposal Review</div>
 <ul class="svc-list">
+  <li class="svc-item">
+    <span class="svc-year">2026</span>
+    <span class="svc-role">Review Panelist - <span class="svc-venue">National Science Foundation (NSF)</span></span>
+  </li>
   <li class="svc-item">
     <span class="svc-year">2026</span>
     <span class="svc-role">Review Panelist - <span class="svc-venue">National Science Foundation (NSF)</span></span>
@@ -131,15 +145,5 @@ author_profile: true
   <li class="svc-item"><span class="svc-role">ACM Transactions on Privacy and Security</span></li>
   <li class="svc-item"><span class="svc-role">ETRI Journal</span></li>
   <li class="svc-item"><span class="svc-role">EURASIP Journal on Wireless Communications and Networking</span></li>
-</ul>
-</div>
-
-<div class="svc-section">
-<div class="svc-section-title">Community Service &amp; K-12 Outreach</div>
-<ul class="svc-list">
-  <li class="svc-item">
-    <span class="svc-year">2021–</span>
-    <span class="svc-role"><strong>Cybersecurity Education Advisory Committee</strong>, South &amp; West Washtenaw Consortium (SWWC) &nbsp;·&nbsp; <a href="https://concentratemedia.com/cybersecurity-programs-prepare-washtenaw-county-high-schoolers-for-future-careers/" target="_blank" style="color:#1565c0;">Media coverage (Oct. 2025)</a></span>
-  </li>
 </ul>
 </div>

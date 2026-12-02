@@ -12,13 +12,22 @@ redirect_from:
 
 /* ── Hero banner ─────────────────────────────────── */
 .hero-banner {
-  background: #093f39;
-  border-radius: 0;
-  padding: 22px 32px 20px;
-  color: #fff;
+  background: linear-gradient(135deg, #eef9f6 0%, #e7f3fa 100%);
+  border: 1px solid #dceee8;
+  border-radius: 18px;
+  padding: 26px 32px 24px;
+  color: #1a1a1a;
   margin-bottom: 24px;
   position: relative;
-  clip-path: polygon(0 0, 100% 0, 100% 88%, 97% 100%, 0 100%);
+  overflow: hidden;
+  box-shadow: 0 2px 14px rgba(9,63,57,0.06);
+}
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0f8b8d 0%, #2ec4b6 50%, #7fd8cd 100%);
 }
 .hero-name {
   font-size: 2em;
@@ -26,29 +35,34 @@ redirect_from:
   letter-spacing: -0.02em;
   margin-bottom: 10px;
   line-height: 1;
+  color: #093f39;
 }
 .hero-title {
-  display: inline-block;
-  font-size: 0.75em;
-  color: #093f39;
-  background: rgba(255,255,255,0.88);
-  border-radius: 3px;
-  padding: 2px 10px;
-  margin-bottom: 5px;
-  font-weight: 600;
+  display: block;
+  font-size: 0.78em;
+  color: #0f6b63;
+  font-weight: 700;
   letter-spacing: 0.01em;
+  line-height: 1.5;
+}
+.hero-title:nth-of-type(2) {
+  color: #5c7570;
+  font-weight: 500;
 }
 .hero-title-wrap {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 4px;
-  margin-bottom: 16px;
+  gap: 5px;
+  margin-top: 8px;
+  margin-bottom: 18px;
+  padding-left: 14px;
+  border-left: 3px solid #2ec4b6;
 }
 .hero-bio {
   font-size: 0.86em;
   line-height: 1.6;
-  color: rgba(255,255,255,0.88);
+  color: #3d4a48;
   max-width: 680px;
   margin-bottom: 14px;
 }
@@ -57,20 +71,20 @@ redirect_from:
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.55);
+  color: #7a9b94;
   margin-bottom: 6px;
 }
 .hero-tags {
   display: flex; flex-wrap: wrap; gap: 6px;
 }
 .hero-tag {
-  background: rgba(255,255,255,0.12);
-  border: 1px solid rgba(255,255,255,0.35);
+  background: #fff;
+  border: 1px solid #cdeae2;
   border-radius: 2px;
   padding: 3px 10px;
   font-size: 0.74em;
   font-weight: 600;
-  color: #fff;
+  color: #0f6b63;
   letter-spacing: 0.02em;
 }
 
@@ -128,7 +142,7 @@ redirect_from:
   border: 1px solid #e8e8e8;
   border-left: 3px solid #093f39;
   border-radius: 4px;
-  font-size: 0.70em;
+  font-size: 0.58em;
   line-height: 1.3;
   align-items: center;
 }
@@ -136,29 +150,14 @@ redirect_from:
   white-space: nowrap;
   font-weight: 700;
   color: #093f39;
-  font-size: 0.72em;
+  font-size: 0.6em;
   min-width: 62px;
   background: #f0f7f5;
   border-radius: 3px;
   padding: 2px 6px;
   text-align: center;
 }
-.news-text { color: #333; flex: 1; }
-.news-badge {
-  display: inline-block;
-  background: #fff3cd;
-  border: 1px solid #ffc107;
-  color: #856404;
-  border-radius: 4px;
-  font-size: 0.75em;
-  font-weight: 700;
-  padding: 2px 7px;
-  margin-right: 4px;
-  white-space: nowrap;
-  vertical-align: middle;
-}
-.news-badge.award { background: #fff0f0; border-color: #e53935; color: #b71c1c; }
-.news-badge.grant { background: #e8f5e9; border-color: #43a047; color: #1b5e20; }
+.news-text { color: #333; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .news-venue {
   font-weight: 700;
   color: #1565c0;
@@ -179,7 +178,7 @@ redirect_from:
 }
 .sponsor-bar .sponsor-label {
   font-size: 0.68em;
-  color: #aaa;
+  color: #666;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -240,39 +239,43 @@ redirect_from:
 <div class="hero-banner">
   <div class="hero-name">Rhongho Jang</div>
   <div class="hero-title-wrap">
-    <span class="hero-title">Assistant Professor · Department of Computer Science · Wayne State University</span>
+    <span class="hero-title">Assistant Professor · Department of Computer Science</span>
     <span class="hero-title">Adjunct Assistant Professor · AI and Data Science (AIDaS) Institute</span>
   </div>
   <div class="hero-bio">
-    I received dual Ph.D. degrees in Computer Science and Engineering (2020), advised by <a href="https://www.cs.ucf.edu/~mohaisen/" target="_blank" style="color:#a8e6df;font-weight:600;">Dr. David Mohaisen</a> (University of Central Florida) and <a href="https://pure.ewha.ac.kr/en/persons/daehun-nyang" target="_blank" style="color:#a8e6df;font-weight:600;">Dr. DaeHun Nyang</a> (Ewha Womans University), and completed a research internship at the USC Information Sciences Institute (ISI) in 2019.
-    I'm directing the <a href="/team/" style="color:#a8e6df;font-weight:600;">NIDS Lab</a> (Networked Intelligence and Distributed Security), where we build next-generation systems that narrow the deployment gap between programmable hardware and AI.
+    I received dual Ph.D. degrees in Computer Science and Engineering (2020).
+    I'm directing the <a href="/team/" style="color:#0d9488;font-weight:800;text-decoration:underline;text-decoration-color:#7fd8cd;text-decoration-thickness:2px;text-underline-offset:2px;">NIDS Lab</a> (Networked Intelligence and Distributed Security), where we build next-generation systems that narrow the deployment gap between programmable hardware and AI.
+    Our goal is the full-scale intelligentization of critical infrastructure to counter the next generation of AI-powered threats. We strengthen its resiliency and sustainability by combining AIOps with agentic systems.
   </div>
   <div class="hero-interests-label">Research Interests</div>
   <div class="hero-tags">
-    <span class="hero-tag">Emerging Infrastructure</span>
     <span class="hero-tag">Network Intelligence</span>
-    <span class="hero-tag">System Resiliency</span>
-<span class="hero-tag">Applied AI</span>
+<span class="hero-tag">LEO Satellite Networks</span>
+<span class="hero-tag">AI-native System Design</span>
+<span class="hero-tag">Cybersecurity</span>
   </div>
 </div>
 
-
-<!-- Sponsors -->
-<div class="sponsor-bar">
-  <span class="sponsor-label">Supported by</span>
-  <a href="https://www.nsf.gov" target="_blank" class="sponsor-item">
-    <img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="width:60px;">
-    <span class="sponsor-name">National Science Foundation</span>
-  </a>
-  <a href="https://engineering.wayne.edu/computer-science" target="_blank" class="sponsor-item">
-    <img src="/files/computer_science_anderson_horz_561.jpg" alt="WSU CS">
-  </a>
-</div>
 
 <!-- News -->
 <div class="about-section">
 <div class="about-section-title">Recent News</div>
 <ul class="news-feed">
+
+  <li class="news-item">
+    <span class="news-date">Nov 2026</span>
+    <span class="news-text">Attended the <span class="news-venue">IEEE INFOCOM 2027</span> PC Meeting in New York.</span>
+  </li>
+
+  <li class="news-item">
+    <span class="news-date">Nov 2026</span>
+    <span class="news-text">Interviewed by <span class="news-venue">CBS</span> on the recent wave of Michigan tech outages.</span>
+  </li>
+
+  <li class="news-item">
+    <span class="news-date">Nov 2026</span>
+    <span class="news-text">Interviewed by <span class="news-venue">WDIV</span> on the Optimizely supply-chain cyberattack.</span>
+  </li>
 
   <li class="news-item">
     <span class="news-date">Jun 2026</span>
@@ -281,7 +284,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Apr 2026</span>
-    <span class="news-text"><span class="news-badge award">Award</span> Received <strong>NSF CAREER Award</strong>. <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2542128" target="_blank">[link]</a></span>
+    <span class="news-text">🏆 Received <strong>NSF CAREER Award</strong>. <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2542128" target="_blank">[link]</a></span>
   </li>
 
   <li class="news-item">
@@ -296,7 +299,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Dec 2025</span>
-    <span class="news-text">Low-and-slow threat detection paper accepted in <span class="news-venue">USENIX NSDI 2026</span>. Congrats to Mehdi!</span>
+    <span class="news-text">Low-and-slow threat detection paper accepted in <span class="news-venue">USENIX NSDI 2026</span>.</span>
   </li>
 
   <li class="news-item">
@@ -311,7 +314,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Apr 2025</span>
-    <span class="news-text">🏅 Mehdi received <strong>Michael Conrad Award ($1,000)</strong> for <span class="news-venue">USENIX Security 2024</span> paper, congrats!</span>
+    <span class="news-text">🏅 Mehdi received <strong>Michael Conrad Award</strong> for his <span class="news-venue">USENIX Security 2024</span> paper.</span>
   </li>
 
   <li class="news-item">
@@ -331,7 +334,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Aug 2023</span>
-    <span class="news-text"><span class="news-badge grant">Grant</span> Received <strong>NSF travel grant</strong> (PI) for IEEE CNS 2022.</span>
+    <span class="news-text"><img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="height:14px;width:14px;vertical-align:-2px;margin-right:4px;"> Received <strong>NSF travel grant</strong> (PI) for IEEE CNS 2023.</span>
   </li>
 
   <li class="news-item">
@@ -351,7 +354,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Aug 2022</span>
-    <span class="news-text"><span class="news-badge grant">Grant</span> Received <strong>NSF HCC grant</strong> (Co-PI) for AI for social goods.</span>
+    <span class="news-text"><img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="height:14px;width:14px;vertical-align:-2px;margin-right:4px;"> Received <strong>NSF HCC grant</strong> (Co-PI) for AI for social goods.</span>
   </li>
 
   <li class="news-item">
@@ -393,6 +396,17 @@ redirect_from:
 <div style="text-align:center;margin-top:6px;">
   <button id="news-toggle" onclick="toggleNews()" style="background:none;border:1px solid #093f39;color:#093f39;font-size:0.72em;font-weight:600;padding:3px 14px;border-radius:3px;cursor:pointer;">Show more</button>
 </div>
+</div>
+
+<!-- Sponsors -->
+<div class="sponsor-bar">
+  <a href="https://www.nsf.gov" target="_blank" class="sponsor-item">
+    <img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="width:60px;">
+    <span class="sponsor-name">National Science Foundation</span>
+  </a>
+  <a href="https://engineering.wayne.edu/computer-science" target="_blank" class="sponsor-item">
+    <img src="/files/computer_science_anderson_horz_561.jpg" alt="WSU CS">
+  </a>
 </div>
 
 <script>
