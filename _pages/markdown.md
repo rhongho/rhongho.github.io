@@ -342,6 +342,7 @@ redirect_from:
 
   <div class="funding-card">
     <div class="funding-title">
+      <img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="height:18px;width:18px;">
       CAREER: In-network GPU Integration for Vision-inspired Generative Inference
     </div>
     <div class="funding-meta">
@@ -354,6 +355,7 @@ redirect_from:
 
   <div class="funding-card">
     <div class="funding-title">
+      <img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="height:18px;width:18px;">
       Collaborative Research: HCC: Online-to-Offline Sexual Violence
     </div>
     <div class="funding-meta">
@@ -366,6 +368,7 @@ redirect_from:
 
   <div class="funding-card">
     <div class="funding-title">
+      <img src="/files/NSF_Official_logo_High_Res_1200ppi.png" alt="NSF" style="height:18px;width:18px;">
       Travel: NSF Student Travel Grant for IEEE CNS 2023
     </div>
     <div class="funding-meta">
