@@ -11,6 +11,7 @@
   clear: both;
   position: static;
   height: auto;
+  flex-shrink: 0;
   margin-top: 0.5em;
   color: mix(#fff, $gray, 45%);
   background-color: mix(#fff, $gray, 95%);
