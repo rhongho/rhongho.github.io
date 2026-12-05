@@ -299,7 +299,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Apr 2026</span>
-    <span class="news-text">🏆 Received <strong>NSF CAREER Award</strong>. <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2542128" target="_blank">[link]</a></span>
+    <span class="news-text">🏆 Received <strong>NSF CAREER Award</strong>.</span>
   </li>
 
   <li class="news-item">
