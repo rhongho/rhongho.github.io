@@ -280,37 +280,6 @@ redirect_from:
     padding-left: 10px;
   }
 }
-
-/* ── Student pub highlight ───────────────────────── */
-.spotlight-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 16px;
-}
-.spotlight-card {
-  background: #fff;
-  border-left: 4px solid #2a7ae2;
-  border-radius: 0 8px 8px 0;
-  border-top: 1px solid #e0e0e0;
-  border-right: 1px solid #e0e0e0;
-  border-bottom: 1px solid #e0e0e0;
-  padding: 14px 16px;
-  transition: box-shadow 0.2s;
-}
-.spotlight-card:hover { box-shadow: 0 3px 14px rgba(0,0,0,0.09); }
-.spotlight-venue {
-  font-size: 0.73em; font-weight: 700;
-  text-transform: uppercase; letter-spacing: 0.05em;
-  color: #2a7ae2; margin-bottom: 5px;
-}
-.spotlight-title {
-  font-size: 0.88em; font-weight: 700;
-  color: #1a1a1a; margin-bottom: 5px;
-  line-height: 1.4;
-}
-.spotlight-title a { color: inherit; text-decoration: none; }
-.spotlight-title a:hover { color: #2a7ae2; }
-.spotlight-authors { font-size: 0.78em; color: #777; }
 </style>
 
 <!-- ── Vision ─────────────────────────────── -->
@@ -465,44 +434,6 @@ redirect_from:
     </div>
   </div>
 
-
-</div>
-</div>
-
-<!-- ── Student Spotlight Publications ────────── -->
-<div class="nids-section">
-<div class="nids-section-title">Selected Publications</div>
-<div class="spotlight-grid">
-
-  <div class="spotlight-card">
-    <div class="spotlight-venue">USENIX NSDI 2026</div>
-    <div class="spotlight-title"><a href="https://www.usenix.org/conference/nsdi26/presentation/mirnajafizadeh" target="_blank">Defeating Slow-and-Low Threats via Diffusion Model-Based Generative Inference</a></div>
-    <div class="spotlight-authors">Seyed Mohammad Mehdi Mirnajafizadeh, Prashant Khanduri, DaeHun Nyang, Rhongho Jang</div>
-  </div>
-
-  <div class="spotlight-card">
-    <div class="spotlight-venue">ISOC NDSS 2025</div>
-    <div class="spotlight-title"><a href="https://www.ndss-symposium.org/ndss-paper/sketchfeature-high-quality-per-flow-feature-extractor-towards-security-aware-data-plane/" target="_blank">SketchFeature: High-Quality Per-Flow Feature Extractor Towards Security-Aware Data Plane</a></div>
-    <div class="spotlight-authors">Sian Kim, Seyed Mohammad Mehdi Mirnajafizadeh, Bara Kim, Rhongho Jang, DaeHun Nyang</div>
-  </div>
-
-  <div class="spotlight-card">
-    <div class="spotlight-venue">USENIX Security 2024</div>
-    <div class="spotlight-title"><a href="https://www.usenix.org/conference/usenixsecurity24/presentation/mirnajafizadeh" target="_blank">Enhancing Network Attack Detection with Distributed and In-Network Data Collection System</a></div>
-    <div class="spotlight-authors">Seyed Mohammad Mehdi Mirnajafizadeh, Ashwin Raam Sethuram, David Mohaisen, DaeHun Nyang, Rhongho Jang</div>
-  </div>
-
-  <div class="spotlight-card">
-    <div class="spotlight-venue">ISOC NDSS 2023</div>
-    <div class="spotlight-title"><a href="https://www.ndss-symposium.org/ndss-paper/a-robust-counting-sketch-for-data-plane-intrusion-detection/" target="_blank">A Robust Counting Sketch for Data Plane Intrusion Detection</a></div>
-    <div class="spotlight-authors">Sian Kim, Changhun Jung, RhongHo Jang, David Mohaisen, DaeHun Nyang</div>
-  </div>
-
-  <div class="spotlight-card">
-    <div class="spotlight-venue">ACM CCS 2022</div>
-    <div class="spotlight-title"><a href="https://dl.acm.org/doi/10.1145/3548606.3560606" target="_blank">A Scalable and Dynamic ACL System for In-Network Defense</a></div>
-    <div class="spotlight-authors">Changhun Jung, Sian Kim, Rhongho Jang, David Mohaisen, DaeHun Nyang</div>
-  </div>
 
 </div>
 </div>
