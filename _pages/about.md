@@ -278,6 +278,11 @@ redirect_from:
   </li>
 
   <li class="news-item">
+    <span class="news-date">Oct 2026</span>
+    <span class="news-text">Gave an invited talk at the <span class="news-venue">University of Windsor</span>.</span>
+  </li>
+
+  <li class="news-item">
     <span class="news-date">Sep 2026</span>
     <span class="news-text">Interviewed by <span class="news-venue">Straight Arrow News</span> on AI in hiring and job interviews.</span>
   </li>
