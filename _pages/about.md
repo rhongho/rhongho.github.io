@@ -30,7 +30,7 @@ redirect_from:
   background: linear-gradient(90deg, #0f8b8d 0%, #2ec4b6 50%, #7fd8cd 100%);
 }
 .hero-name {
-  font-size: 2em;
+  font-size: 1.6em;
   font-weight: 900;
   letter-spacing: -0.02em;
   margin-bottom: 10px;
