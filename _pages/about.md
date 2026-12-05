@@ -263,6 +263,11 @@ redirect_from:
 <ul class="news-feed">
 
   <li class="news-item">
+    <span class="news-date">Dec 2026</span>
+    <span class="news-text">Interviewed by <span class="news-venue">Michigan Public Radio</span> on the impact of the NSA encryption security warning on individuals.</span>
+  </li>
+
+  <li class="news-item">
     <span class="news-date">Nov 2026</span>
     <span class="news-text">Attended the <span class="news-venue">IEEE INFOCOM 2027</span> PC Meeting in New York.</span>
   </li>
