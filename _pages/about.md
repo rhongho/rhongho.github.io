@@ -264,7 +264,7 @@ redirect_from:
 
   <li class="news-item">
     <span class="news-date">Dec 2026</span>
-    <span class="news-text">Interviewed by <span class="news-venue">Michigan Public Radio</span> on the impact of the NSA encryption security warning on individuals.</span>
+    <span class="news-text">Interviewed by <span class="news-venue">Michigan Public Radio</span> on the NSA encryption security warning.</span>
   </li>
 
   <li class="news-item">
